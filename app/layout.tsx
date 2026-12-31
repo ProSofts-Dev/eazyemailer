@@ -7,6 +7,7 @@ import AuthProvider from '@/components/auth-provider';
 import { OnbordaProvider, Onborda } from "onborda";
 import { steps } from "@/lib/steps";
 import WalkthroughCard from "@/components/cards/walkthrough-card";
+import { JustReleasePopup } from "@/components/promo/just-release-popup";
 
 const ubuntu = Ubuntu({
   subsets: ['latin'],
@@ -41,6 +42,7 @@ export default function RootLayout({
               >
                 {children}
                 <Toaster />
+                <JustReleasePopup />
               </ThemeProvider>
             </AuthProvider>
           </Onborda>
